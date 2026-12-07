@@ -1,0 +1,14 @@
+{
+  "name": "vzz-logistics",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 4174",
+    "build": "next build --webpack",
+    "start": "node server.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "next": "16.4.6", "react": "19.2.0", "react-dom": "19.2.0" },
+  "devDependencies": { "typescript": "^5.7.0", "@types/node": "^22.0.0", "@types/react": "^19.0.0", "@types/react-dom": "^19.0.0" },
+  "engines": { "node": ">=20.9.0" }
+}
