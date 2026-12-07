@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://vzz-logistics-cameroon.nicholas-young-eng.chatgpt.site'),
+  metadataBase: new URL('https://vzzlogistics.com'),
   title: 'VZZ Logistics | Dump Truck Services in Cameroon',
   description: 'Request a dump truck for sand, gravel, crushed stone, soil and construction materials across Cameroon. VZZ Logistics keeps your project moving.',
   openGraph: {
@@ -10,6 +10,14 @@ export const metadata: Metadata = {
     description: 'Dump truck services and construction material transport in Cameroon.',
     images: [{ url: '/images/howo-classic-reference.jpg', width: 1080, height: 1080, alt: 'White HOWO trucks' }],
     type: 'website',
+  },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/brand/favicon.png', type: 'image/png' },
+      { url: '/icon.png', type: 'image/png', sizes: '192x192' },
+    ],
+    apple: '/apple-touch-icon.png',
   },
 };
 export const viewport: Viewport = { themeColor: '#061c3c' };

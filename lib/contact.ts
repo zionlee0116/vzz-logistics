@@ -1,5 +1,5 @@
 export const contact = {
-  email: 'contact@vzzlogistics.cm',
+  email: 'inbound@vzzlogistics.com',
   /** International number without spaces or a plus sign. Placeholder until a real number is supplied. */
   whatsappE164: '2370000000',
 };

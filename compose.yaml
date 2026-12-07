@@ -1,0 +1,17 @@
+name: vzzlogistic
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    image: vzzlogistic-web:local
+    container_name: vzzlogistic-web
+    restart: unless-stopped
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    name: vzzcrm_internal
+    external: true
